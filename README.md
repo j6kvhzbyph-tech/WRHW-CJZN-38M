@@ -1,4 +1,4 @@
-# WRHW-CJZN-15M
+# WRHW-CJZN-38M
 
 A new generation of simple large model, designed specifically for writing, with 15M parameters, based on Python and online composition data, fully proficient in essays from grades 1 to 9, totaling 250,000 pieces. Since the training data was collected from the internet, commercial use is not allowed, and any consequences of commercial use are at your own risk. Developed by LT Office and CJZN.
 
