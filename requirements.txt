@@ -1,0 +1,7 @@
+# WRHW 依赖极少：只有 torch 是硬依赖（numpy 会被 torch 自动使用，可选）
+# A100 上推荐 CUDA 12.x 版本的 PyTorch；很多云镜像已预装，先跑 check_env.py 看看。
+#
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+#
+# 或者直接用 requirements.txt（若镜像未预装）：
+torch>=2.4

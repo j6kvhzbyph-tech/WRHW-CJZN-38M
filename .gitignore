@@ -1,0 +1,43 @@
+# ---- 训练数据与语料（不发布，版权归原作者）----
+data/
+data_pool/
+zuowen_corpus/
+raw/
+pool/
+
+# ---- 模型权重（走 GitHub Releases，不进仓库）----
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.bin
+models/
+out/
+out_*/
+
+# ---- 训练日志与产物 ----
+log.csv
+train.log
+sft.log
+sft2.log
+*.log
+bench_result.json
+
+# ---- 打包产物 ----
+*.tar.gz
+*.zip
+_release_stage/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
